@@ -1,18 +1,14 @@
-import type { ReactNode } from 'react';
-import Navbar from './Navbar';
+import type { IChildren } from '@/types';
 import Footer from './Footer';
-
-export interface IChildren {
-  children: ReactNode;
-}
+import Navbar from './Navbar';
 
 const CommonLayout = ({ children }: IChildren) => {
   return (
-    <>
+    <div className="min-h-screen flex flex-col">
       <Navbar />
-      <div>{children}</div>
+      <div className="grow-1">{children}</div>
       <Footer />
-    </>
+    </div>
   );
 };
 
